@@ -1,0 +1,4 @@
+__crc_transsion_hwinfo_add = 0x6933b10e;
+__crc_transsion_misc_add = 0x69be1851;
+__crc_transsion_emi_detect = 0xcb2632af;
+__crc_transsion_ufs_detect = 0xafc21af5;

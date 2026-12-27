@@ -1,0 +1,5 @@
+__crc_ts_enable_irq_ex = 0xb7de20a0;
+__crc_ts_get_ts_data = 0x8743d664;
+__crc_ts_isr_control_ex = 0x2ac5bec0;
+__crc_ts_reset_controller_ex = 0x57c37163;
+__crc_ovt_tcm_add_module = 0xbde5d149;

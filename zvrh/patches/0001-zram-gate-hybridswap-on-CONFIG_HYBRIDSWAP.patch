@@ -1,0 +1,25 @@
+From: ZVRH clean-room build fix <zvrh@local>
+Subject: [PATCH] zram: only descend into hybridswap/ when CONFIG_HYBRIDSWAP=y
+
+The public OSS kernel 5.4.254 tree unconditionally descends into
+drivers/block/zram/hybridswap/ whenever CONFIG_ZRAM=m, even though
+hybridswap/Makefile always builds hyb.o and hybridswap/zram_drv.h assumes
+CONFIG_HYBRIDSWAP_CORE. With stock parity config
+(CONFIG_ZRAM=m, CONFIG_ZRAM_WRITEBACK=y, # CONFIG_HYBRIDSWAP is not set)
+this fails to compile:
+
+  zram_drv.h: duplicate member 'bdev', 'old_block_size', 'nr_pages'
+  zram_drv.c: no member named 'blk_idx' in 'struct zram_table_entry'
+
+The stock KI5m V218 kernel has no hybridswap module (no hyb.ko among the
+132 stock modules). Gate the subdirectory on CONFIG_HYBRIDSWAP so stock
+parity builds cleanly while hybridswap remains available when enabled.
+
+--- a/drivers/block/zram/Makefile
++++ b/drivers/block/zram/Makefile
+@@ -6,4 +6,4 @@ zram-$(CONFIG_ZRAM_DEDUP)	+=	zram_dedup.o
+ 
+ obj-$(CONFIG_ZRAM)	+=	zram.o
+ 
+-obj-$(CONFIG_ZRAM)      += hybridswap/
++obj-$(CONFIG_HYBRIDSWAP) += hybridswap/

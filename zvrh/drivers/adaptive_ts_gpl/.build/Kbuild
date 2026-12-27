@@ -1,0 +1,6 @@
+# Full-parity GPL-2.0 adaptive_ts module assembled from the OSS kernel tree.
+# Source: kernel-ums9230-5.4/kernel_modules/kernel5.4/input/touchscreen/adaptive_ts_transsion
+adaptive_ts-y := ats_core.o ats_event.o ats_i2c.o ats_loader.o ats_spi.o \
+	ats_nt36xxx_spi.o ats_nt36xxx_ext_proc.o ats_nt36xxx_fw_update.o \
+	ats_nt36xxx_mp_ctrlram.o
+obj-m := adaptive_ts.o

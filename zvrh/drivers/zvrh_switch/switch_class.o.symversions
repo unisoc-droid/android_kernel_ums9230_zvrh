@@ -1,0 +1,3 @@
+__crc_switch_set_state = 0xa1bc7c35;
+__crc_switch_dev_register = 0x55b3a312;
+__crc_switch_dev_unregister = 0xb63e989e;
