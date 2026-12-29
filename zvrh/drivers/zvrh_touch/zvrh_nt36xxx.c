@@ -4,7 +4,7 @@
  *                  (UMS9230 / qogirl6, stock V218).
  *
  * This implementation is written from the observed device ABI contract
- * (../TOUCH_CONTRACT.md) and the public Novatek NT36xxx register/packet
+ * (zvrh-docs/TOUCH_CONTRACT.md) and the public Novatek NT36xxx register/packet
  * interface. It does not contain vendor binary code.
  *
  * Verified against: live stock kernel 5.4.254-android12-9-660864-g899afa163bc4

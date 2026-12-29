@@ -5,7 +5,7 @@
  * Registers platform driver "switch-gpio", consumes legacy
  * gpio_switch_platform_data or an optional "switch-gpio" DT node, mirrors the
  * GPIO raw value into the switch class and reports changes through a deferred
- * work item. Reconstructed from the shipped ABI contract in SWITCH_CONTRACT.md.
+ * work item. Reconstructed from the shipped ABI contract in zvrh-docs/SWITCH_CONTRACT.md.
  */
 
 #include <linux/gpio.h>

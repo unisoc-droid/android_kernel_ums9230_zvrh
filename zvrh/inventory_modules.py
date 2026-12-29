@@ -1,16 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""Read-only ELF .modinfo inventory for stock vendor_dlkm kernel modules.
-
-Parses the 132 stock .ko files byte-by-byte (ELF64 LE section headers ->
-.shstrtab -> .modinfo) without loading, executing, or disassembling any
-proprietary code.  Only public module metadata (license, vermagic, alias,
-depends, description, parm) and load-order text files are recorded.
-
-Optionally joins that inventory with the 1-by-1 kernel config parity report
-(``--audit``) to produce a boot-impact gap register mapping each Kconfig-absent
-stock symbol to its stock module and clean-room rewrite disposition.
-"""
+"""Read-only ELF .modinfo inventory for vendor kernel modules."""
 from __future__ import annotations
 
 import argparse

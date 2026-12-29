@@ -1,7 +1,7 @@
 # Build a GPL-2.0 sgm41516_charger.ko from the in-tree GPL-2.0 sgm41512_chg.c
 # using a clean-room ABI transform. No vendor .ko or proprietary blob is used.
 # Stock extcon/PD additions (11 sgm41516_* symbols) are documented as an
-# unimplemented gap in REA_ZWORD_SOURCE_MAP.md; this module is a host-build
+# unimplemented gap in zvrh-docs/REA_ZWORD_SOURCE_MAP.md; this module is a host-build
 # candidate only, not claimed device-verified.
 
 KSRC ?= /home/zovrah/Projects/ki5m/kernel-ums9230-5.4

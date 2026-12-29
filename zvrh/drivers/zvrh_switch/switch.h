@@ -3,7 +3,7 @@
  * Clean-room ABI header for the Android switch class.
  *
  * Layout reconstructed from stock KI5m V218 switch_class.ko / switch_gpio.ko
- * (see SWITCH_CONTRACT.md). Consumed by external GPL modules sc27xx_typec.ko
+ * (see zvrh-docs/SWITCH_CONTRACT.md). Consumed by external GPL modules sc27xx_typec.ko
  * and extcon-usb-gpio.ko via switch_dev_register/switch_dev_unregister/
  * switch_set_state; the first 40 bytes of struct switch_dev are ABI-frozen.
  */

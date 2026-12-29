@@ -4,7 +4,7 @@
  *
  * Reconstructed solely from the shipped ABI contract (sysfs attributes,
  * uevent keys, exported symbol set and struct switch_dev offsets) documented
- * in SWITCH_CONTRACT.md. No proprietary source or binary code is copied.
+ * in zvrh-docs/SWITCH_CONTRACT.md. No proprietary source or binary code is copied.
  */
 
 #include <linux/device.h>

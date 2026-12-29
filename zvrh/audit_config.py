@@ -1,23 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""1-by-1 parity audit: stock ikconfig vs a generated kernel .config.
-
-Classifies every differing symbol as:
-  missing_enabled  stock =y/=m, generated not enabled
-  valdiff          both present (incl. unset) with different values
-  extra_enabled    generated =y/=m, stock not enabled
-and annotates each with Kconfig-presence in the candidate kernel tree
-(absent = vendor symbol with no OSS Kconfig in this tree; needs a
-clean-room driver, not a defconfig tweak) and a coarse boot-impact class.
-
-Also emits a corrective defconfig fragment (``--fragment``) containing only
-symbols that are present in Kconfig: missing/valdiff -> stock value,
-extra -> ``# CONFIG_X is not set``.  Toolchain symbols (compiler/linker/LTO/
-CFI versions) are excluded from the fragment: they follow the builder, not
-the device config.
-
-Read-only: parses config text and Kconfig files; builds nothing.
-"""
+"""Stock ikconfig vs kernel .config parity audit."""
 from __future__ import annotations
 
 import argparse

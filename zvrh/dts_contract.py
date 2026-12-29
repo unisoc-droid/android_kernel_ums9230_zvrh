@@ -1,15 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""Clean-room DTS/DTB -> kernel driver contract checker for TECNO KI5m (V218).
-
-Derives the required driver surface directly from public device-tree
-compatibles in the stock DTBO text and stock base DTB, plus stock
-``modules.alias`` OF modaliases, then checks each requirement against the
-generated ZVRH kernel config parity report.
-
-No proprietary source or binary code is copied: compatibles, modaliases and
-CONFIG_* names are public interface metadata.
-"""
+"""DTS/DTB to kernel driver contract checker."""
 from __future__ import annotations
 
 import argparse
